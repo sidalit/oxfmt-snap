@@ -34,7 +34,7 @@ Use `oxfmt --check .` to check formatting without changing files.
 
 ## Configure
 
-Use your project's `.oxfmtrc.json`. See the [upstream documentation](https://oxc.rs/docs/guide/usage/formatter.html) for settings.
+Use your project's `.oxfmtrc.json`. See the [upstream documentation](https://oxc.rs/docs/guide/usage/formatter) for settings.
 
 ```bash
 sudo snap connect oxfmt:removable-media   # optional: /media, /mnt

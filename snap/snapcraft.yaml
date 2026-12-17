@@ -13,7 +13,7 @@ description: |
 license: MIT
 grade: stable
 confinement: strict
-website: https://oxc.rs/docs/guide/usage/formatter.html
+website: https://oxc.rs/docs/guide/usage/formatter
 source-code:
   - https://github.com/oxc-project/oxc
   - https://github.com/sidalit/oxfmt-snap
