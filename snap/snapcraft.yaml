@@ -6,10 +6,25 @@ icon: snap/gui/oxfmt.png
 summary: Fast formatter for JavaScript, TypeScript and web projects
 description: |
   Oxfmt is a fast formatter for JavaScript, TypeScript, JSON, CSS, Markdown
-  and other project files. This snap provides the standalone command-line
-  application distributed through GitHub releases.
+  and other project files.
 
-  Run oxfmt --write . to format a project, or oxfmt --check . to check it.
+  **Getting started**
+
+  Format a project, or check it without changing files:
+
+     cd ~/my-project
+     oxfmt --write .
+     oxfmt --check .
+
+  **Settings**
+
+  Settings are read from the .oxfmtrc.json file of your project.
+
+  **Access**
+
+  Oxfmt can format projects in your home directory. Editor integration,
+  formatting from standard input and Prettier or Tailwind plugins are
+  unavailable.
 license: MIT
 grade: stable
 confinement: strict
